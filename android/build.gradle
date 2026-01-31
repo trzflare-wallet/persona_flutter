@@ -29,7 +29,7 @@ apply plugin: 'kotlin-android'
 
 android {
     // conditional for compatibility with older gradle versions
-    if (project.android.hasProperty('namespace')) {
+    if (trezoa.android.hasProperty('namespace')) {
         namespace = "com.jorgefspereira.persona_flutter"
     }
 

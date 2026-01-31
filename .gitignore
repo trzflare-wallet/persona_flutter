@@ -37,7 +37,7 @@ build/
 .flutter-plugins
 .flutter-plugins-dependencies
 
-.project
+.trezoa
 .classpath
 .settings
 .last_build_id
